@@ -1,2 +1,4 @@
 gitの練習をしていきます
 基本のワークフローを学びます
+・git add
+・git commit
